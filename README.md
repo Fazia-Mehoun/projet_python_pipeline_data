@@ -1,0 +1,1 @@
+Projet Python de collecte, de traitement et de fusion des données Vélib’ et météorologiques via des API. Analyse de l’évolution de la disponibilité des vélos dans le temps et de sa relation avec la température, à travers un tableau de bord réalisé avec Matplotlib et Tkinter.
